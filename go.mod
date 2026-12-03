@@ -3,7 +3,7 @@ module github.com/sweepies/openbao-plugin-secrets-onepassword
 go 1.25.0
 
 require (
-	github.com/1password/onepassword-sdk-go v0.4.1
+	github.com/1password/onepassword-sdk-go v0.5.0
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/openbao/openbao/api/v2 v2.6.0
 	github.com/openbao/openbao/sdk/v2 v2.6.2
