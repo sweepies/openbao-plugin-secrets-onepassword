@@ -92,7 +92,7 @@ jobs:
           # A pull request's ref_name ("6/merge") is not a valid tag.
           tags: ${{ env.IMAGE }}:${{ github.event_name == 'push' && github.ref_name || 'v0.0.0' }}
           provenance: false
-          sbom: false
+          sbom: true
       - if: github.event_name == 'push'
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
