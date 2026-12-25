@@ -1,5 +1,5 @@
 [tools]
-go = "1.27.3"
+go = "1.27.5"
 golangci-lint = "2.15.0"
 # The race detector needs cgo; zig supplies the C compiler.
 zig = "0.17.0"
